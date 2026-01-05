@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DoAnVB\\WindowsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|d:\\doanvb\\windowsapp1\\formthongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formthongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formthongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formthongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqlsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqlsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqlsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqlsanpham.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqlkhachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqlkhachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqlkhachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqlkhachhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqldonhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqldonhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formqldonhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formqldonhang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formgiohang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formgiohang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formgiohang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formgiohang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formdangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formdangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\formdangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:formdangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|D:\\DoAnVB\\WindowsApp1\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{7D6F17B8-39D7-4F74-BDAE-6B3A8B45BC1C}|WindowsApp1.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormThongTin.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormThongTin.vb",
+              "RelativeDocumentMoniker": "FormThongTin.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormThongTin.vb",
+              "RelativeToolTip": "FormThongTin.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:22:03.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormThongTin.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormThongTin.vb",
+              "RelativeDocumentMoniker": "FormThongTin.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormThongTin.vb [Design]",
+              "RelativeToolTip": "FormThongTin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:22:01.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormSanPham.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormSanPham.vb",
+              "RelativeDocumentMoniker": "FormSanPham.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormSanPham.vb",
+              "RelativeToolTip": "FormSanPham.vb",
+              "ViewState": "AgIAAG4AAAAAAAAAAAA9wHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:21:11.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormSanPham.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormSanPham.vb",
+              "RelativeDocumentMoniker": "FormSanPham.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormSanPham.vb [Design]",
+              "RelativeToolTip": "FormSanPham.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:21:06.73Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormQLSanPham.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLSanPham.vb",
+              "RelativeDocumentMoniker": "FormQLSanPham.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLSanPham.vb",
+              "RelativeToolTip": "FormQLSanPham.vb",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:20:24.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormQLSanPham.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLSanPham.vb",
+              "RelativeDocumentMoniker": "FormQLSanPham.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLSanPham.vb [Design]",
+              "RelativeToolTip": "FormQLSanPham.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:20:22.364Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormQLKhachHang.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLKhachHang.vb",
+              "RelativeDocumentMoniker": "FormQLKhachHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLKhachHang.vb [Design]",
+              "RelativeToolTip": "FormQLKhachHang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:19:55.76Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormQLDonHang.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLDonHang.vb",
+              "RelativeDocumentMoniker": "FormQLDonHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLDonHang.vb [Design]",
+              "RelativeToolTip": "FormQLDonHang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:19:50.046Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormGioHang.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormGioHang.vb",
+              "RelativeDocumentMoniker": "FormGioHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormGioHang.vb",
+              "RelativeToolTip": "FormGioHang.vb",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAwwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:19:01.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormQLDonHang.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLDonHang.vb",
+              "RelativeDocumentMoniker": "FormQLDonHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLDonHang.vb",
+              "RelativeToolTip": "FormQLDonHang.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-21T14:13:19.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormQLKhachHang.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormQLKhachHang.vb",
+              "RelativeDocumentMoniker": "FormQLKhachHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormQLKhachHang.vb",
+              "RelativeToolTip": "FormQLKhachHang.vb",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAkwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-21T14:43:38.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormGioHang.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormGioHang.vb",
+              "RelativeDocumentMoniker": "FormGioHang.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormGioHang.vb [Design]",
+              "RelativeToolTip": "FormGioHang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:19:00.102Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormDangKy.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormDangKy.vb",
+              "RelativeDocumentMoniker": "FormDangKy.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormDangKy.vb",
+              "RelativeToolTip": "FormDangKy.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:18:12.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormDangKy.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\FormDangKy.vb",
+              "RelativeDocumentMoniker": "FormDangKy.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\FormDangKy.vb [Design]",
+              "RelativeToolTip": "FormDangKy.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:18:10.644Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\Form3.vb",
+              "RelativeDocumentMoniker": "Form3.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\Form3.vb",
+              "RelativeToolTip": "Form3.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:17:46.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form3.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\Form3.vb",
+              "RelativeDocumentMoniker": "Form3.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\Form3.vb [Design]",
+              "RelativeToolTip": "Form3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:17:44.815Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\Form2.vb",
+              "RelativeDocumentMoniker": "Form2.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\Form2.vb",
+              "RelativeToolTip": "Form2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:17:38.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\Form2.vb",
+              "RelativeDocumentMoniker": "Form2.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\Form2.vb [Design]",
+              "RelativeToolTip": "Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:17:28.933Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\DoAnVB\\WindowsApp1\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "D:\\DoAnVB\\WindowsApp1\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-22T01:16:43.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
